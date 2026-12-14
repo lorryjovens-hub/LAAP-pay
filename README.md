@@ -43,3 +43,7 @@ P0 先完成支付领域模型、资金流图、威胁模型、监管/渠道可�
 
 ## 10. Non-goals
 不发行未经审查的储值/稳定币，不自行托管用户资金，不绕过支付渠道风控，不把链上转账或 Agent 签名视为法定支付授权，不允许 Agent 自主扩大预算。
+
+
+## Detailed architecture
+- [LAAP-pay architecture and responsibility plan](docs/LAAP_PAY_ARCHITECTURE.md)
